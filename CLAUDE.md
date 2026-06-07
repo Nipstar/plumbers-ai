@@ -62,7 +62,7 @@ v2 widget in `<head>` with shared public key + agent ID. `data-dynamic` is `{"si
 
 ## Demo
 
-Currently reuses the generic Bolt demo number (+44 7782 214455). **TODO flag for Andy:** swap for a plumbing-specific demo agent/number when one is live. The Bolt chat-iframe modal is inherited from the template.
+Real plumbing intake demo: **+44 333 051 0944** (plumbing intake configuration on Retell). Surfaced in hero CTA, demo phone card, case-study strip and FAQ. The Bolt chat-iframe modal is inherited from the template — TODO flag in markup for Andy to swap for a plumbing-specific chat demo when available.
 
 ## SEO Content Rules
 

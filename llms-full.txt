@@ -32,7 +32,7 @@
 - Emergency triage: burst pipes, leaks causing damage, no heat in winter, no hot water with vulnerable occupants, gas smells flagged urgent and text/call escalation
 - Books jobs into Google Calendar, Outlook, Calendly, Jobber, ServiceM8, Tradify, Commusoft and most UK booking + job-management tools
 - Calls and transcripts handled confidentially, UK GDPR-compliant, DPA on request
-- Live demo: +44 7782 214455 (generic UK SME configuration — plumber-specific demo flagged for Andy)
+- Live demo: +44 333 051 0944 (real plumbing intake configuration on Retell)
 - Built on Retell AI by Certified Partner Antek Automation
 - No long-term contracts
 
@@ -100,7 +100,7 @@ We deliver an AI plumbing answering service + AI chat receptionist + job workflo
 Pricing is bespoke per plumbing business and depends on call volume, complexity and integrations. Book a free discovery call for a clear, no-obligation quote. No long-term contracts.
 
 ### Live Demo
-- Phone: +44 7782 214455 (generic UK SME configuration — plumber-specific configuration flagged for Andy)
+- Phone: +44 333 051 0944 (real plumbing intake configuration on Retell)
 - Available 24/7
 - Powered by Retell AI
 
