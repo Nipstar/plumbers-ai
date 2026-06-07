@@ -1,0 +1,123 @@
+# Antek Automation — AI Receptionist for Plumbers
+> AI plumbing answering service + AI voice agent for UK plumbers. 24/7 call answering — qualifies the job (boiler, leak, drain, install, emergency), books into the calendar, flags emergencies, never quotes or performs gas work. Network position: plumber-vertical spoke off the national receptionist hub (aivoiceagentreceptionist.co.uk).
+
+## About Antek Automation
+- Trading name: Antek Automation (sole trader)
+- Founded by: Andy Norman (30+ years in UK field service and managed print)
+- Headquarters: Chantry House, 38 Chantry Way, Andover, Hampshire SP10 1LZ
+- Phone: 0333 038 9960
+- Email: hello@antekautomation.com
+- ICO Registration: ZC133436
+- DUNS Number: 235593033
+- Certified Retell AI Partner, FSB Member
+- Brand hub: https://www.antekautomation.com
+- This site: https://aiforplumbers.co.uk (plumber-vertical spoke)
+- National receptionist hub: https://aivoiceagentreceptionist.co.uk
+- Sister vertical sites: https://aiforelectricians.co.uk · https://aireceptionistforlawfirms.co.uk
+
+## What This Site Covers
+- AI voice receptionist for plumbers — 24/7 call answering, job qualification, booking, emergency triage
+- AI chat receptionist — website + WhatsApp + Facebook Messenger enquiry capture for plumbers
+- Job & workflow automation — quote follow-ups, booking confirmations, reminders, reviews, calendar sync
+- Audience: sole trader plumbers, plumbing and heating engineers, Gas Safe registered engineers, bathroom installers, drainage specialists, emergency plumbers, commercial plumbing contractors, multi-van plumbing firms
+- Service area: United Kingdom
+
+## What the AI Does NOT Do
+- Does not quote or perform gas work — all gas work carried out by the customer's Gas Safe registered engineers
+- Does not diagnose faults; captures, qualifies, books, escalates
+- Antek is not Gas Safe registered — Gas Safe registration belongs to the plumber, not Antek
+
+## Key Facts
+- 24/7 cover including evenings, weekends, bank holidays and overnight
+- Emergency triage: burst pipes, leaks causing damage, no heat in winter, no hot water with vulnerable occupants, gas smells flagged urgent and text/call escalation
+- Books jobs into Google Calendar, Outlook, Calendly, Jobber, ServiceM8, Tradify, Commusoft and most UK booking + job-management tools
+- Calls and transcripts handled confidentially, UK GDPR-compliant, DPA on request
+- Live demo: +44 7782 214455 (generic UK SME configuration — plumber-specific demo flagged for Andy)
+- Built on Retell AI by Certified Partner Antek Automation
+- No long-term contracts
+
+## Contact
+- This site: https://aiforplumbers.co.uk
+- Phone: 0333 038 9960
+- Email: hello@aiforplumbers.co.uk
+- Book a free discovery call: see /#contact on this site
+
+## Full Context (extended)
+
+### Parent Organisation
+AI Receptionist for Plumbers is part of the **Antek Automation** network — a UK AI automation agency.
+
+- Brand hub: https://www.antekautomation.com
+- Founder: Andy Norman (30+ years in UK field service and managed print)
+- HQ: Chantry House, 38 Chantry Way, Andover, Hampshire SP10 1LZ
+- ICO Registration: ZC133436
+- DUNS Number: 235593033
+- Certified Retell AI Partner, FSB Member
+- Telephone: 0333 038 9960
+- Email: hello@antekautomation.com
+
+### Service Coverage — UK-wide
+We deliver an AI plumbing answering service + AI chat receptionist + job workflow automation to UK plumbers nationally — England, Scotland, Wales and Northern Ireland. Discovery calls are free and run for 30 minutes. Most deployments go live within 24-72 hours of scoping sign-off.
+
+### What the AI Receptionist Does
+- Answers every inbound call in the business's name, 24/7
+- Asks what the job is (boiler service/repair, leak, blocked drain, no hot water, bathroom install, emergency callout)
+- Captures caller name, address, contact details, job description
+- Qualifies by job type and urgency
+- Books jobs straight into the calendar
+- Flags emergencies (burst pipe, no heat, gas smell, leak causing damage) and escalates by call or text
+- Sends an instant written summary of every call by text or email
+- Handles multiple calls simultaneously — no engaged tones, no queue
+
+### What the AI Does Not Do
+- The AI does not quote or perform gas work — all gas work carried out by your Gas Safe registered engineers
+- The AI does not diagnose plumbing faults; it captures the report and books the visit
+- Antek is not Gas Safe registered; Gas Safe registration belongs to your engineers
+
+### Plumber Business Types We Serve
+- Sole trader plumbers
+- Plumbing & heating engineers
+- Gas Safe registered engineers
+- Bathroom installers
+- Drainage specialists
+- Emergency plumbers (24/7 callouts)
+- Commercial plumbing contractors
+- Multi-van plumbing firms
+
+### Integrations
+- Calendars: Google Calendar, Outlook, Calendly
+- Trades CMS / job management: Jobber, ServiceM8, Tradify, Commusoft (others via webhook, email summary or CSV export)
+- Forms/CRM: integration via n8n + webhooks; confirmed during scoping
+
+### Confidentiality and UK GDPR
+- Call data and transcripts handled with caller-data access controls
+- Configurable retention (default: call recordings 90 days, transcripts 12 months)
+- Data residency: UK / EU
+- UK GDPR-compliant
+- Data Processing Agreement available on request
+
+### Pricing
+Pricing is bespoke per plumbing business and depends on call volume, complexity and integrations. Book a free discovery call for a clear, no-obligation quote. No long-term contracts.
+
+### Live Demo
+- Phone: +44 7782 214455 (generic UK SME configuration — plumber-specific configuration flagged for Andy)
+- Available 24/7
+- Powered by Retell AI
+
+### Why UK Plumbers Choose Us
+- Built for plumbers — every deployment configured for the business it serves (service menu, callout area, urgent-call protocol, guide prices, engineer routing)
+- Backed by Antek Automation — founded by Andy Norman, 30+ years in UK field service
+- Certified Retell AI Partner — enterprise-grade voice technology at small-business prices
+- Handles emergency callouts — burst pipes, leaks, no heat, no hot water, gas smells escalated to your on-call mobile
+
+### Network Sister Sites
+- Antek brand hub: https://www.antekautomation.com
+- National receptionist hub: https://aivoiceagentreceptionist.co.uk
+- AI for Electricians (sister trade vertical): https://aiforelectricians.co.uk
+- AI Receptionist for Law Firms (sister legal vertical): https://aireceptionistforlawfirms.co.uk
+
+### Contact
+- Site: https://aiforplumbers.co.uk
+- Phone: 0333 038 9960
+- Email: hello@aiforplumbers.co.uk
+- Book a free discovery call: see /#contact on this site
