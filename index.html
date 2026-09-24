@@ -2411,60 +2411,7 @@
       }, { threshold: 0.5 });
       counters.forEach(function(c) { counterObserver.observe(c); });
 
-      /* ── Contact Form ────────────────────────────── */
-      var form = document.getElementById('contactForm');
-      var toast = document.getElementById('formToast');
-      form.addEventListener('submit', function(e) {
-        e.preventDefault();
-
-        // Honeypot check
-        if (form.querySelector('[name="website"]').value) return;
-
-        var submitBtn = form.querySelector('.form__submit');
-        submitBtn.disabled = true;
-        submitBtn.textContent = 'Sending...';
-        toast.className = 'form__toast';
-        toast.style.display = 'none';
-
-        var data = {
-          name: form.querySelector('[name="name"]').value.trim(),
-          email: form.querySelector('[name="email"]').value.trim(),
-          phone: form.querySelector('[name="phone"]').value.trim(),
-          business: form.querySelector('[name="business"]').value.trim(),
-          message: form.querySelector('[name="message"]').value.trim(),
-          source: form.querySelector('[name="source"]').value,
-          page_url: window.location.href
-        };
-
-        // Basic validation
-        if (!data.name || !data.email) {
-          toast.textContent = 'Please fill in your name and email.';
-          toast.className = 'form__toast form__toast--error';
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Send Message';
-          return;
-        }
-
-        fetch('https://antekauto.app.n8n.cloud/webhook/29e3a09b-5b23-489b-a800-a07262afb4cb', {
-          method: 'POST',
-          headers: { 'Content-Type': 'application/json' },
-          body: JSON.stringify(data)
-        })
-        .then(function(res) {
-          if (!res.ok) throw new Error('Network error');
-          toast.textContent = 'Thanks! We\'ll be in touch shortly.';
-          toast.className = 'form__toast form__toast--success';
-          form.reset();
-        })
-        .catch(function() {
-          toast.textContent = 'Something went wrong. Please try again or book a call instead.';
-          toast.className = 'form__toast form__toast--error';
-        })
-        .finally(function() {
-          submitBtn.disabled = false;
-          submitBtn.textContent = 'Send Message';
-        });
-      });
+      // Contact form is the n8n iframe in #contact; no inline form handler needed.
 
     })();
   </script>
