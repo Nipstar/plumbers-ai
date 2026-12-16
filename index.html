@@ -2465,7 +2465,7 @@
       <div class="bolt-modal__header">
         <p class="bolt-modal__title">Live AI plumber receptionist voice agent — speak to it now</p>
         <div class="bolt-modal__actions">
-          <a class="bolt-modal__open" href="https://agent.retellai.com/orb/agent_d09b5b92385dd243758ac4ffe1?token=b2499396c91cdb3e491bfcd7741768fd" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
+          <a class="bolt-modal__open" href="https://www.antekautomation.com/demo/plumbing?from=aiforplumbers.co.uk" target="_blank" rel="noopener noreferrer">Open in new tab ↗</a>
           <button type="button" class="bolt-modal__close" id="retellModalClose" aria-label="Close">&times;</button>
         </div>
       </div>
@@ -2478,7 +2478,7 @@
       var frame = document.getElementById('retellModalFrame');
       var closeBtn = document.getElementById('retellModalClose');
       if (!modal || !frame || !closeBtn) return;
-      var SRC = 'https://agent.retellai.com/orb/agent_d09b5b92385dd243758ac4ffe1?token=b2499396c91cdb3e491bfcd7741768fd';
+      var SRC = 'https://www.antekautomation.com/demo/plumbing?from=aiforplumbers.co.uk';
 
       function open() {
         if (frame.src !== SRC) frame.src = SRC;
@@ -2486,13 +2486,15 @@
         modal.setAttribute('aria-hidden', 'false');
         document.body.style.overflow = 'hidden';
         if (typeof window.gtag === 'function') {
-          window.gtag('event', 'demo_voice_open', { event_category: 'demo', target: 'retell-orb' });
+          window.gtag('event', 'demo_voice_open', { event_category: 'demo', target: 'antek-demo' });
         }
       }
       function close() {
         modal.classList.remove('visible');
         modal.setAttribute('aria-hidden', 'true');
         document.body.style.overflow = '';
+        // end the call and release the mic when closed
+        frame.src = 'about:blank';
       }
       window.openRetellDemo = open;
       closeBtn.addEventListener('click', close);
