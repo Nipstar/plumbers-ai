@@ -1848,7 +1848,7 @@
               <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
             </div>
             <h3>Chat with a Live AI Reception Demo</h3>
-            <p>Open a live AI chat demo running on a real UK client site. See how it greets, captures details and books — the same pattern we deploy as AI chat reception for plumbers.</p>
+            <p>Open a live AI chat demo running on our demo site. See how it greets, captures details and books — the same pattern we deploy as AI chat reception for plumbers.</p>
             <!-- TODO (Andy): swap openBoltDemo for a plumbing-specific chat demo when one is live. -->
             <button type="button" class="demo-card__cta" onclick="window.openBoltDemo && window.openBoltDemo();">
               Open the Live Chat Demo
@@ -1914,6 +1914,13 @@
             </div>
           </div>
         </div>
+      </div>
+      <div style="max-width:760px;margin:0 auto;padding:32px 20px 0;text-align:center">
+        <a href="https://boltelectrical.uk/" target="_blank" rel="noopener" style="display:block;color:inherit;text-decoration:none">
+          <img src="images/bolt.webp" alt="Bolt Electrical demo website: flip a switch to see a guide price" width="1200" height="582" loading="lazy" style="display:block;width:100%;height:auto;border-radius:14px;box-shadow:0 14px 34px rgba(0,0,0,.35)">
+          <span style="display:inline-block;margin:18px 0 10px;padding:14px 26px;border-radius:8px;background:#f7d417;color:#1c2226;font-weight:700">Flip a switch, see the price: try our demo site &rarr;</span>
+        </a>
+        <p style="margin:0;font-size:14px;opacity:.8">A made-up electrician with the chat, phone and call-back demos built in.</p>
       </div>
     </section>
 
@@ -2185,13 +2192,20 @@
         </div>
         <div class="contact__grid">
           <div class="contact__form-wrap reveal">
-            <iframe
-              src="https://auto.juxtarank.com/form/17d8ddcd-4860-4dde-bd4a-2de0adb518e2"
-              title="Contact AI Receptionist for Plumbers"
-              loading="lazy"
-              referrerpolicy="no-referrer-when-downgrade"
-              style="width:100%;min-height:1200px;border:1px solid #1e293b;border-radius:8px;background:#0a0f1c;display:block;padding:0;"
-              allow="clipboard-write"></iframe>
+            <form id="nl-form" class="nl-form" novalidate>
+              <label for="nl-name">Name</label><input id="nl-name" name="name" type="text" autocomplete="name" required>
+              <label for="nl-business">Business name</label><input id="nl-business" name="business" type="text" autocomplete="organization">
+              <label for="nl-email">Email</label><input id="nl-email" name="email" type="email" autocomplete="email" required>
+              <label for="nl-phone">Phone</label><input id="nl-phone" name="phone" type="tel" autocomplete="tel">
+              <label for="nl-need">What do you need?</label><select id="nl-need" name="need"><option>An AI voice receptionist</option><option>An AI website chatbot</option><option>Both</option><option>Not sure yet</option></select>
+              <label for="nl-message">Message</label><textarea id="nl-message" name="message" rows="4"></textarea>
+              <div class="nl-hp" aria-hidden="true"><label for="nl-website">Website</label><input id="nl-website" name="website" type="text" tabindex="-1" autocomplete="off"></div>
+              <input type="hidden" name="site" value="aiforplumbers.co.uk"><input type="hidden" name="source" value="ai-plumbers"><input type="hidden" name="site_type" value="ai"><input type="hidden" name="package" value="none"><input type="hidden" name="utm_source"><input type="hidden" name="utm_medium"><input type="hidden" name="utm_campaign">
+              <div class="nl-check"><input id="nl-consent" name="consent" type="checkbox" value="yes" required><label for="nl-consent">I agree to be contacted about my enquiry. <a href="/privacy-policy.html">Privacy policy</a></label></div>
+              <div id="nl-ts"></div>
+              <button type="submit">Send my enquiry</button>
+              <p id="nl-status" role="status"></p>
+            </form>
           </div>
           <div class="contact__cal reveal">
             <h3>Book Directly Into Our Calendar</h3>
@@ -2505,5 +2519,72 @@
     })();
   </script>
 
+  <style>
+    .nl-form{background:#0a0f1c;border:1px solid #1e293b;border-radius:8px;padding:24px;color:#f1f5f9;text-align:left}
+    .nl-form label{display:block;font-size:15px;margin:14px 0 6px;color:#f1f5f9}
+    .nl-form input:not([type=checkbox]),.nl-form select,.nl-form textarea{width:100%;box-sizing:border-box;min-height:48px;padding:12px;background:#111827;border:1px solid #334155;border-radius:6px;color:#f1f5f9;font:400 16px/1.4 inherit}
+    .nl-form .nl-check{display:flex;gap:10px;align-items:flex-start;margin:16px 0}.nl-form .nl-check input{width:24px;height:24px;flex:none}.nl-form .nl-check label{margin:0}
+    .nl-form a{color:#93c5fd;text-decoration:underline}
+    .nl-form .nl-hp{position:absolute;left:-9999px}
+    .nl-form button{width:100%;min-height:52px;margin-top:14px;border:0;border-radius:6px;background:#2563eb;color:#fff;font-weight:700;font-size:16px;cursor:pointer}
+    .nl-form button:disabled{opacity:.6;cursor:default}
+    #nl-ts{min-height:65px}#nl-status{margin:12px 0 0;font-weight:700}
+  </style>
+  <script>
+    (function () {
+      var form = document.getElementById('nl-form');
+      if (!form) return;
+      var domain = 'aiforplumbers.co.uk';
+      var live = location.hostname === domain || location.hostname === 'www.' + domain;
+      var token = '';
+      var params = new URLSearchParams(location.search);
+      ['utm_source', 'utm_medium', 'utm_campaign'].forEach(function (k) { form.elements[k].value = params.get(k) || ''; });
+      window.nlTurnstile = function () {
+        window.turnstile.render('#nl-ts', {
+          sitekey: live ? '0x4AAAAAAF6ZtK4LBRTVuwVN' : '1x00000000000000000000AA', theme: 'dark',
+          callback: function (t) { token = t; },
+          'expired-callback': function () { token = ''; }
+        });
+      };
+      var load = function () {
+        var s = document.createElement('script');
+        s.src = 'https://challenges.cloudflare.com/turnstile/v0/api.js?render=explicit&onload=nlTurnstile';
+        s.async = true;
+        document.head.appendChild(s);
+      };
+      if ('IntersectionObserver' in window) {
+        var seen = new IntersectionObserver(function (e) { if (e[0].isIntersecting) { seen.disconnect(); load(); } }, { rootMargin: '300px' });
+        seen.observe(form);
+      } else { load(); }
+      form.addEventListener('submit', function (e) {
+        e.preventDefault();
+        var status = document.getElementById('nl-status');
+        var btn = form.querySelector('button');
+        status.textContent = '';
+        if (!form.reportValidity()) return;
+        if (!token) { status.textContent = 'The security check has not finished. Wait a moment and try again.'; return; }
+        var data = {};
+        new FormData(form).forEach(function (v, k) { data[k] = String(v).trim(); });
+        delete data['cf-turnstile-response'];
+        data.page_url = location.href;
+        data.cf_turnstile_response = token;
+        btn.disabled = true;
+        fetch('https://auto.juxtarank.com/webhook/antek-network-lead', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(data) })
+          .then(function (r) {
+            return r.json().then(function (j) { if (r.status !== 200 || j.ok !== true) throw new Error('refused'); });
+          })
+          .then(function () {
+            form.innerHTML = '<p role="status">Thank you. Andy will be in touch within one working day.</p>';
+            if (typeof window.gtag === 'function') window.gtag('event', 'form_submit', { form_source: 'contact_form' });
+          })
+          .catch(function () {
+            status.textContent = 'That did not send. Please call 0333 038 9960.';
+            btn.disabled = false;
+            token = '';
+            if (window.turnstile) window.turnstile.reset();
+          });
+      });
+    })();
+  </script>
 </body>
 </html>
