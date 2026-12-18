@@ -6,5 +6,15 @@
     "directory": "./public",
     "html_handling": "none",
     "not_found_handling": "404-page"
-  }
+  },
+  "routes": [
+    {
+      "pattern": "aiforplumbers.co.uk/*",
+      "zone_name": "aiforplumbers.co.uk"
+    },
+    {
+      "pattern": "www.aiforplumbers.co.uk/*",
+      "zone_name": "aiforplumbers.co.uk"
+    }
+  ]
 }
